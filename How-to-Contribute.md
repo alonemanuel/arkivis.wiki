@@ -36,15 +36,5 @@ We welcome contributions from everyone who is interested in improving and expand
    - Push your changes to GitHub and submit a pull request to the main Arkivis repository.
    - Ensure your pull request describes exactly what changes you've made and references any related issues.
 
-Code Review Process
+## Code Review Process
 Once you submit a pull request, the project maintainers will review your changes. If everything is in order, your contributions will be merged into the main project.
-
-## Coding Standards
-Please adhere to the coding standards described in Coding Standards to ensure consistency throughout the codebase.
-
-## Thank you for considering contributing to Arkivis. Your efforts are highly appreciated and will help make Arkivis even better for everyone.
-
-
-### Conclusion
-
-These pages provide a structured way to document your project comprehensively. Remember to update your wiki regularly as your project evolves. This setup not only helps new users and developers get acquainted with Arkivis but also encourages and facilitates meaningful contributions.
